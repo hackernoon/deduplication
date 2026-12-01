@@ -26,4 +26,4 @@ Format: term|field|original label|wikipedia title|year|duplicate label|wikipedia
 5. **Monthly — refresh** every term's pageviews and sources.
 
 Run any step by hand: Actions → daily-terms → Run workflow → publish / mine / refresh-all.
-Optional secrets: HN_SEARCH_APP/KEY/INDEX (earliest HackerNoon story). No AI API is used.
+Optional secrets: HN_SEARCH_APP/KEY/INDEX (earliest HackerNoon story). No AI API is used.sljnfknfd
