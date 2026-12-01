@@ -1,0 +1,34 @@
+# 2026-12-01 · published from the /admin queue
+Apple TV|media|Apple TV (device)|Apple TV (device)|2007|Apple TV (streaming service)|Apple TV (streaming service)|2019|Home media streaming device from Apple vs. american video streaming service.||||
+Chromium|science|Chromium|Chromium|1797|Chromium (web browser)|Chromium (web browser)|2008|Chemical element with atomic number 24 (Cr) vs. open-source web browser project.||||
+Pistol|media|Pistol|Pistol||Pistol (miniseries)|Pistol (miniseries)|2022|Type of handgun where the firing chamber is integral to the barrel vs. 2022 biographical drama miniseries.||||
+Supreme|media|Supreme (brand)|Supreme (brand)|1994|Supreme (film)|Supreme (film)|2016|American skateboarding lifestyle brand vs. 2016 Indian Telugu-language action comedy film.||||
+Wine|code|Wine|Wine||Wine (software)|Wine (software)|1993|Alcoholic drink made from grapes vs. windows compatibility software.||||
+Fandom|internet|Fandom|Fandom||Fandom (website)|Fandom (website)|2004|Subculture composed of fans sharing a common interest vs. american entertainment media conglomerate.||||
+Shadow the Hedgehog|gaming|Shadow the Hedgehog|Shadow the Hedgehog||Shadow the Hedgehog (video game)|Shadow the Hedgehog (video game)|2005|Video game character vs. 2005 video game.||||
+Sophia|internet|Sophia (robot)|Sophia (robot)|2015|Sophia (Gnosticism)|Sophia (Gnosticism)||Social humanoid robot vs. feminine figure in Gnosticism.||||
+Opus|media|Opus (audio format)|Opus (audio format)|2012|Opus (film)|Opus (film)|2025|Lossy audio coding format vs. 2025 film by Mark Anthony Green.||||
+Half-Life|gaming|Half-life|Half-life||Half-Life (video game)|Half-Life (video game)|1998|Time for exponential decay to remove half of a quantity vs. 1998 video game.||||
+R|code|R|R||R (programming language)|R (programming language)|1993|18th letter of the Latin alphabet vs. programming language for statistics.||||
+Delphi|code|Delphi|Delphi||Delphi (software)|Delphi (software)|1995|Sacred site and oracle of Ancient Greece vs. programming language and IDE.||||
+Lisp|code|Lisp|Lisp||Lisp (programming language)|Lisp (programming language)|1958|Medical condition vs. programming language family.||||
+B|code|B|B||B (programming language)|B (programming language)|1969|Second letter of the Latin alphabet vs. procedural programming language.||||
+Paper Tiger|media|Paper tiger|Paper tiger||Paper Tiger (2026 film)|Paper Tiger (2026 film)|2026|Chinese phrase for an ineffectual threat vs. film by James Gray.||||
+Vox|internet|Vox (political party)|Vox (political party)|2013|Vox (website)|Vox (website)|2014|Far-right political party in Spain vs. american news website.||||
+Mayday|media|Mayday (Canadian TV series)|Mayday (Canadian TV series)|2003|Mayday (2026 film)|Mayday (2026 film)|2026|Canadian documentary television program vs. american action comedy film.||||
+D|code|D|D||D (programming language)|D (programming language)|2001|Fourth letter of the Latin alphabet vs. multi-paradigm system programming language.||||
+Anonymous|security|Anonymous (hacker group)|Anonymous (hacker group)|2003|Anonymous (film)|Anonymous (film)|2011|Decentralized hacktivist collective vs. 2011 film by Roland Emmerich.||||
+Snake|gaming|Snake|Snake||Snake (video game genre)|Snake (video game genre)||Limbless, scaly, elongate reptile vs. video game genre.||||
+Red Scare|media|Red Scare|Red Scare||Red Scare (podcast)|Red Scare (podcast)|2018|Event causing fear of left-wing ideology vs. american culture and comedy podcast.||||
+Havok|gaming|Havok (software)|Havok (software)||Havok (character)|Havok (character)||Video game middleware vs. marvel Comics superhero.||||
+World|crypto|World|World||World (blockchain)|World (blockchain)|2019|Totality of existing entities vs. cryptocurrency project.||||
+Rare|gaming|Rare (company)|Rare (company)|1985|Rare (Selena Gomez album)|Rare (Selena Gomez album)|2020|British video game developer vs. 2020 studio album by Selena Gomez.||||
+Scene|media|Scene (2026 film)|Scene (2026 film)|2026|Scene (subculture)|Scene (subculture)||Indian film by Jithu Madhavan vs. youth subculture.||||
+Cars|media|The Cars|The Cars|1976|Cars (film)|Cars (film)|2006|American rock band vs. 2006 film by John Lasseter.||||
+War|media|War|War||War (TV series)|War (TV series)|2026|Intense armed conflict vs. british-American television series (2026–).||||
+Kappa|business|Kappa (brand)|Kappa (brand)|1916|Kappa (folklore)|Kappa (folklore)||Italian sportswear brand vs. japanese mythical creature.||||
+Skid Row|media|Skid row|Skid row||Skid Row (American band)|Skid Row (American band)|1986|Impoverished urban area in North America vs. american rock band.||||
+HIM|media|HIM (Finnish band)|HIM (Finnish band)|1995|Him (2025 film)|Him (2025 film)|2025|Finnish rock band vs. 2025 film by Justin Tipping.||||
+Bonnie and Clyde|fintech|Bonnie and Clyde|Bonnie and Clyde||Bonnie and Clyde (film)|Bonnie and Clyde (film)|1967|Bank robbers in the 1930s vs. 1967 film by Arthur Penn.||||
+Perception|media|Perception|Perception||Perception (TV series)|Perception (TV series)|2012|Interpretation of sensory information vs. american crime drama television series.||||
+F|internet|F|F||F (New York City Subway service)|F (New York City Subway service)|1940|Sixth letter of the Latin alphabet vs. rapid transit service.||||
