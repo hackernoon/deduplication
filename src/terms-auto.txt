@@ -32,3 +32,21 @@ HIM|media|HIM (Finnish band)|HIM (Finnish band)|1995|Him (2025 film)|Him (2025 f
 Bonnie and Clyde|fintech|Bonnie and Clyde|Bonnie and Clyde||Bonnie and Clyde (film)|Bonnie and Clyde (film)|1967|Bank robbers in the 1930s vs. 1967 film by Arthur Penn.||||
 Perception|media|Perception|Perception||Perception (TV series)|Perception (TV series)|2012|Interpretation of sensory information vs. american crime drama television series.||||
 F|internet|F|F||F (New York City Subway service)|F (New York City Subway service)|1940|Sixth letter of the Latin alphabet vs. rapid transit service.||||
+# 2026-12-08 · published from the /admin queue
+Obi-Wan Kenobi|science|Obi-Wan Kenobi|Obi-Wan Kenobi|1977|Obi-Wan Kenobi (miniseries)|Obi-Wan Kenobi (miniseries)|2022|Star Wars character vs. 2022 Star Wars television miniseries.||||
+Dynasty|media|Dynasty|Dynasty||Dynasty (1981 TV series)|Dynasty (1981 TV series)|1981|Sequence of rulers considered members of the same family vs. american prime time soap opera.||||
+Vivo|media|Vivo (technology company)|Vivo (technology company)|2009|Vivo (film)|Vivo (film)|2021|Chinese technology company vs. 2021 film by Kirk DeMicco.||||
+Sleeping Dogs|gaming|Sleeping Dogs (video game)|Sleeping Dogs (video game)|2012|Sleeping Dogs (2024 film)|Sleeping Dogs (2024 film)|2024|2012 video game vs. film by Adam Cooper.||||
+Gun|gaming|Gun|Gun||Gun (video game)|Gun (video game)|2005|Device that launches projectiles vs. 2005 video game.||||
+Mega Man|gaming|Mega Man (1987 video game)|Mega Man (1987 video game)|1987|Mega Man|Mega Man|1987|NES/Famicom action-platform video game vs. video game franchise.||||
+River|media|River|River||River (2026 film)|River (2026 film)|2026|Natural flowing freshwater stream vs. film by Joshua Giuliano.||||
+Mr. Big|media|Mr. Big (Sex and the City)|Mr. Big (Sex and the City)|1955|Mr. Big (American band)|Mr. Big (American band)|1988|Fictional character from American TV series Sex and the City vs. american hard rock band.||||
+Perfume|media|Perfume|Perfume||Perfume (novel)|Perfume (novel)|1949|Mixture of fragrant substance vs. 1985 novel by Patrick Süskind.||||
+Raya|code|Raya (app)|Raya (app)|2015|Raya (Disney character)|Raya (Disney character)||American dating and networking app for iOS vs. fictional character from Raya and the Last Dragon.||||
+Death|media|Death|Death||Death (metal band)|Death (metal band)|1983|End of an organism's life vs. american death metal band.||||
+Hyperion|media|Hyperion (Simmons novel)|Hyperion (Simmons novel)|1989|Hyperion (Titan)|Hyperion (Titan)||1989 novel by Dan Simmons vs. solar god in Greek mythology.||||
+The Blues Brothers|media|The Blues Brothers|The Blues Brothers|1978|The Blues Brothers (film)|The Blues Brothers (film)|1980|American blues and soul band vs. 1980 film by John Landis.||||
+Middlesex|media|Middlesex|Middlesex||Middlesex (novel)|Middlesex (novel)|2002|Historic county of England vs. 2002 novel by Jeffrey Eugenides.||||
+Insomnia|media|Insomnia|Insomnia||Insomnia (novel)|Insomnia (novel)|1994|Disorder causing trouble with sleeping vs. 1994 novel by Stephen King.||||
+Wings of Fire|media|Wings of Fire (autobiography)|Wings of Fire (autobiography)|1999|Wings of Fire (novel series)|Wings of Fire (novel series)|2012|||||
+Peep Show|media|Peep show|Peep show||Peep Show (British TV series)|Peep Show (British TV series)|2003|Erotic entertainment viewed through a viewing slot vs. british sitcom.||||
